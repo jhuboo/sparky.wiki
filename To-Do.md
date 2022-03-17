@@ -6,3 +6,4 @@
 * Video Classification - https://github.com/tensorflow/examples/tree/master/lite/examples/video_classification/raspberry_pi
 * Fetch (Boston Dynamics Spot) - https://github.com/jhuboo/spot-sdk/tree/master/docs/python/fetch_tutorial
 * More Examples of Spot - https://github.com/boston-dynamics/spot-sdk/tree/master/python/examples
+* Freenove Robot Kit - https://github.com/jhuboo/Freenove_Robot_Dog_Kit_for_Raspberry_Pi
